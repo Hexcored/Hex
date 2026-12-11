@@ -1,0 +1,25 @@
+# Expected upstream repository files (hit2345/Peabl, main)
+README.md
+START_HEN_1402_EXPERIMENTAL.bat
+START_HEN_1404.bat
+afterglow-g.js
+akatsuki.png
+core.js
+go-s.html
+go.html
+hen1402_184.bin
+hen1404.bin
+index.html
+int64.js
+jb-g.js
+launch.html
+launch.js
+logo.png
+matrix.js
+mem.js
+patchset.bin
+ps4_offsets.js
+server.py
+sp_hx_krw.js
+sp_hx_tables.js
+style.css
